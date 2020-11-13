@@ -17,6 +17,8 @@ La possibilité de pouvoir disposer ces écrans au sein d'un environnement, on n
 
 ### Pour qui ? A qui le projet s'adresse t-il ?
 
+Alors que l'information est à porté de tout.e.s, pourquoi continue-t-on de croire en des théories du complot ?
+
 ### Quel est le plus grand défi à surmonter dans votre projet ?
 
 J'ai fait le choix que sur une période de  minutes, afin de permettre au spectateur de pouvoir comprendre rapidement le jeux, qu'il ne connaisse pas toutes les règles, il y a des règles implicites comme la combinatoire des expériences audio-visuelles qui se lanceront pendant l'expérience. Le spectateur fait des choix sans savoir comment ces derniers vont se répercuter, le set sera à la fois généré aléatoirement et influencé par certains canaux.
