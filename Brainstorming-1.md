@@ -27,7 +27,7 @@ J'ai fait le choix que sur une période de  minutes, afin de permettre au specta
 
 ## Questions 2 :
 
-Ceci est un test
+cf. [L'exercice du Pouvoir](https://fr.wikipedia.org/wiki/L%27Exercice_de_l%27%C3%89tat)
 
 ### Que souhaitez-vous faire passer à travers votre projet ?
 
