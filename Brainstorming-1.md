@@ -33,6 +33,16 @@ Pour que la narration puisse tenir, choisir un sujet, trouver des manières d'in
 
 [Cambridge Analytica Netflix](https://www.youtube.com/watch?v=8YO7dXNhFjc)
 
+Faire un animatique départ résumant le contexte de départ
+
+"Vous êtes pour cette loi, vous êtes contre cette loi ?"
+
+Comment donner la règle du jeu ?
+
+Possibilité de droit de citation
+
+définir une arborescence de causalité
+
 ### Que souhaitez-vous faire passer à travers votre projet ?
 
 ### Pourquoi ainsi ? Pourquoi le choix (ou non) de l'animation ?
