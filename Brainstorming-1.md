@@ -41,6 +41,8 @@ Comment donner la règle du jeu ?
 
 Possibilité de droit de citation
 
+Écrire ma règle du jeu.
+
 définir une arborescence de causalité
 
 ### Que souhaitez-vous faire passer à travers votre projet ?
