@@ -4,15 +4,22 @@
 
 ### Pourquoi ce sujet ? Quelles sont les intentions de l'histoire que vous racontez ?
 
-
+Expérience VR de 10 minutes racontant l'histoire d'un agent, incarné par le spectateur, dont l'objectif est d'influencer un débat en cours afin de faire voter une loi, un expert pour parlementaire
 
 ### Pourquoi vous ? Pourquoi cela vous intéresse t-il ? En quoi cela est-il important pour vous ? Pourquoi ce sujet doit-il être traité par vous ?
 
+L'information est en continue et le spectateur doit piloter les différents canaux (écrans type jt, graphique, enregistrements audio,... reprenant des codes médiatiques usuels) qui s'offrent à lui.
+
 ### Pourquoi maintenant (rapport à la société contemporain, à l'actualité...) ?
+
+Réutiliser des codes médiatiques actuellement existant.
+La possibilité de pouvoir disposer ces écrans au sein d'un environnement, on ne peut pas avoir tout les canaux en même temps, pour écouter confortablement un canal il est possible de l'agrandir, mais ce au détriment du nombre de canaux affichable. 
 
 ### Pour qui ? A qui le projet s'adresse t-il ?
 
 ### Quel est le plus grand défi à surmonter dans votre projet ?
+
+J'ai fait le choix que sur une période de  minutes, afin de permettre au spectateur de pouvoir comprendre rapidement le jeux, qu'il ne connaisse pas toutes les règles, il y a des règles implicites comme la combinatoire des expériences audio-visuelles qui se lanceront pendant l'expérience. Le spectateur fait des choix sans savoir comment ces derniers vont se répercuter, le set sera à la fois généré aléatoirement et influencé par certains canaux.
 
 ### Une fois les réponses à la première série de questions satisfaisante vous pouvez envisager de vous poser la deuxième série de question pour préciser vos choix et définir vos choix de médium, vos choix graphiques;
 
