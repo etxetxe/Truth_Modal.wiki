@@ -25,6 +25,8 @@ J'ai fait le choix que sur une période de  minutes, afin de permettre au specta
 
 ## Questions 2 :
 
+Ceci est un test
+
 ### Que souhaitez-vous faire passer à travers votre projet ?
 
 ### Pourquoi ainsi ? Pourquoi le choix (ou non) de l'animation ?
