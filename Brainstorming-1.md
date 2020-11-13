@@ -29,6 +29,10 @@ J'ai fait le choix que sur une période de  minutes, afin de permettre au specta
 
 cf. [L'exercice du Pouvoir](https://fr.wikipedia.org/wiki/L%27Exercice_de_l%27%C3%89tat)
 
+Pour que la narration puisse tenir, choisir un sujet, trouver des manières d'influencer le débat
+
+[Cambridge Analytica Netflix](https://www.youtube.com/watch?v=8YO7dXNhFjc)
+
 ### Que souhaitez-vous faire passer à travers votre projet ?
 
 ### Pourquoi ainsi ? Pourquoi le choix (ou non) de l'animation ?
