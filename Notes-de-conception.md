@@ -10,17 +10,17 @@ En posant le constat inquiétant que l'actualité en flux continu influence les 
 
 Depuis quelques temps je m'intéresse à un domaine que l'on rassemble autour des formules [**d'Ère post-vérité**](https://fr.wikipedia.org/wiki/%C3%88re_post-v%C3%A9rit%C3%A9), des techniques liées au [**"Fact-Checking"**](https://fr.wikipedia.org/wiki/V%C3%A9rification_des_faits) et aux méthodes utilisées notamment dans le courant du [**Scepticisme scientifique**](https://fr.wikipedia.org/wiki/Scepticisme_scientifique).
 
-Au travers de ces éléments, j'y décode une évolution inquiétante de nos sociétés : la profusion de l'information et de son accessibilité devrait permettre à chacun.e de se forger un avis propre qui ne serait pas assujettis à une ligne idéologique particulière et de par la même encourager la démocratie en encourageant la diversité d'opinion. Pourtant, une véritable culture de la manipulation qui favorise une méfiance vis-à-vis des média et de l'objectivité scientifique pullule en marge de ce flux informationnel et interactionnel continu.
+Au travers de ces éléments, j'y décode une évolution inquiétante de nos sociétés : la profusion de l'information et de son accessibilité devrait permettre à chacun.e de se forger un avis propre qui ne serait pas assujettie à une ligne idéologique particulière et de par la même encourager la démocratie en encourageant la diversité d'opinion. Pourtant, une véritable culture de la manipulation qui favorise une méfiance vis-à-vis des média et de l'objectivité scientifique pullule en marge de ces flux informationnels et interactionnels continu.
 
 Pourquoi et par quelles procédés la post-vérité parvient à s'afficher comme une voix visible et recevable alors que son objectif est d'intoxiquer le débat ? Comment, à travers une prise de conscience de nos biais cognitifs, se prémunir contre ces attaques ?
 
 ### Pourquoi maintenant (rapport à la société contemporain, à l'actualité...) ?
 
-Donald Trump, 45eme Président américain entre 2016 et 2020, est porté à nue comme un représentant de [l'anti-intelligentsia](https://fr.wikipedia.org/wiki/Intelligentsia), notamment par la frange extrémiste de [l'Atl-Right](https://fr.wikipedia.org/wiki/Alt-right) qui en fait uns des protagonistes de la théorie [**QAnon**](https://fr.wikipedia.org/wiki/QAnon), mais également comme un porte-parole des ["Oublié.e.s"](https://www.monde-diplomatique.fr/2018/08/HOCHSCHILD/58963) avec son slogan _"Make America Great Again"_. Selon lui, puisqu'il a été vaincu, c'est parce que les média se concentraient plus sur son attitude que son programme, et qu'il [dérangerait "le système"](https://www.monde-diplomatique.fr/2020/02/HALIMI/61348) par conséquence.
+Donald Trump, 45eme Président américain entre 2016 et 2020, est porté aux nues comme un représentant de [l'anti-intelligentsia](https://fr.wikipedia.org/wiki/Intelligentsia), notamment par la frange extrémiste de [l'Atl-Right](https://fr.wikipedia.org/wiki/Alt-right) qui en fait un des protagonistes de la théorie [**QAnon**](https://fr.wikipedia.org/wiki/QAnon), mais également comme un porte-parole des ["Oublié.e.s"](https://www.monde-diplomatique.fr/2018/08/HOCHSCHILD/58963) avec son slogan _"Make America Great Again"_. Selon lui, puisqu'il a été vaincu, c'est parce que les média se concentraient plus sur son attitude que sur son programme, et qu'il [dérangerait "le système"](https://www.monde-diplomatique.fr/2020/02/HALIMI/61348) par conséquence.
 
-[Hold-Up](https://fr.wikipedia.org/wiki/Hold-up_(film,_2020)) est un documentaire à charge sur les errements de la gestion du Covid19, qui a été depuis ["débunké"](https://www.facebook.com/598019356910092/posts/3721338887911441/) car il amenait par des arguments fallacieux à suspendre notre esprit critique pour accepter des idées contestables. Mais bien qu'une réflexion à charge sur l'inanité du discours gouvernemental par rapport à une mauvaise gestion soit légitime malgré la forme qu'elle prend, un certain nombre de voix politique de l'opposition ont accepté l'idée qu'elle puisse être une "opinion" comme une autre, malgré ses aberrations rhétoriques.
+[Hold-Up](https://fr.wikipedia.org/wiki/Hold-up_(film,_2020)) est un documentaire à charge sur les errements de la gestion du Covid19, qui a été depuis ["débunké"](https://www.facebook.com/598019356910092/posts/3721338887911441/) car il amenait par des arguments fallacieux à suspendre notre esprit critique pour accepter des idées contestables. Mais bien qu'une réflexion à charge sur l'inanité du discours gouvernemental par rapport à une mauvaise gestion soit légitime malgré la forme qu'elle prend, un certain nombre de voix politique de l'opposition ont accepté l'idée que ce type de document puisse être une "opinion" comme une autre, malgré ses aberrations rhétoriques.
 
-Pendant longtemps, les réseaux sociaux ne se sont pas intéressé à ce que partageaient les gens, ils s'occupaient avent tout des outils mais pas du contenu, l'intérêt est de générer du revenu sur les échanges et les trafics. [Paul Horner](https://www.lumni.fr/video/paul-horner-le-roi-des-fake-news#containerType=program&containerSlug=la-fabrique-du-mensonge) a prouvé que l'on pouvait même gagner de l'argent sur la crédulité des gens en faisant l'expérience cynique d'alimenter le flux de l'extrême-droite [**d'intox**](https://cnrtl.fr/definition/intox).
+Pendant longtemps, les réseaux sociaux ne se sont pas intéressé à ce que partageaient les gens, s’occupant avant tout des outils mais pas du contenu, l'intérêt étant de générer du revenu sur les échanges et les trafics. [Paul Horner](https://www.lumni.fr/video/paul-horner-le-roi-des-fake-news#containerType=program&containerSlug=la-fabrique-du-mensonge) a prouvé de manière flagrante que l'on pouvait même gagner de l'argent sur la crédulité des gens en faisant l'expérience cynique d'alimenter le flux de l'extrême-droite [**d'intox**](https://cnrtl.fr/definition/intox).
 
 Ces faits d'actualités partagent en commun le fait de légitimer des discours complotistes en arguant la libre expression des idées alors que ces derniers délégitiment le consensus démocratique et scientifique par le biais du relativisme en avançant notamment que la vérité est une opinion parmi d'autre. Plus on cherche à discréditer son détracteur, plus on entretient sa croyance mais l'inverse est également vrai ...  
 
@@ -57,9 +57,89 @@ Pour ce faire, celui-ci évolue dans un bureau où sont disposés sur les murs d
 Afin de pouvoir démêler le vrai du faux, le spectateur doit disposer ces écrans au sein de son environnement et croiser ainsi les différentes informations qui peuvent apparaître successivement ou simultanément et persister plus ou moins longtemps. On ne peut afficher qu'un nombre limité d'écran à la fois qu'il est possible d'agrandir ou de réduire, influant de ce fait sur le nombre de canaux affichable, afin d'isoler un canal sur lequel on voudrait se concentrer en particulier.
 
 Réutiliser des codes médiatiques actuellement existant.
-La possibilité de pouvoir disposer ces écrans au sein d'un environnement, on ne peut pas avoir tout les canaux en même temps, pour écouter confortablement un canal il est possible de l'agrandir, mais ce au détriment du nombre de canaux affichable. 
+La possibilité de pouvoir disposer ces écrans au sein d'un environnement, on ne peut pas avoir tout les canaux en même temps, pour écouter confortablement un canal il est possible de l'agrandir, mais ce au détriment du nombre de canaux affichable.
 
-L'information est en continue et le spectateur doit piloter les différents canaux (écrans type JT, graphiques, enregistrements audio,... reprenant des codes médiatiques usuels) qui s'offrent à lui.
+### Pourquoi ainsi ? Pourquoi le choix (ou non) de l'animation ? de la VR ?
+
+Mon projet s'inscrit à l'origine dans le développement d'un travail de recherche écrit autour de la [Bifurcation comme manière de singulariser des pratiques artistique](www.bifurcation.etxetxe.fr) et j'avais envie de décoder et explorer les flux d'informations de manière sensible et corporelle.
+
+J'ai commencé à m'intéresser plus en détail à l'esthétique et aux thématiques liés au mouvement Cyberpunk et l'idée de faire incarner un "cowboy dataïste" tel que ceux présent dans le [Neuromancien](https://fr.wikipedia.org/wiki/Neuromancien) de William Gibson, me plaisait.
+
+Ce sont des personnage vivant en marge des institutions qui prêtent leur expertise aux plus offrants sans chercher à rallier une bannière et qui doivent naviguer dans différents niveaux de réalités successif et à adapter en permanence leur manière d'interpréter le mode. L'autre point concerne la neutralité et l'anonymat qui permet une marge d'interprétation pour le spectateur.
+
+***
+
+![image](https://images-na.ssl-images-amazon.com/images/I/91yXdjXLTjL.jpg)
+
+***
+
+### Quels graphisme et son pour quel sens ?
+
+### Connaissez vous des précurseurs à votre projets ? Des œuvres ou artistes qui sont des sources d'inspiration ? d'autres films qui traitent du même sujet (même s'ils le traitent différemment) ? En quoi votre projet s'inspire ou se détache de ces références ?
+
+[L'exercice de l'Etat](https://fr.wikipedia.org/wiki/L%27Exercice_de_l%27%C3%89tat) : Une plongée au cœur d'un fait d'actualité à chaud du point de vue d'un ministre.
+
+***
+
+![image](http://www.cinemapassion.com/covers_temp/covers3/L_Exercice_de_l_Etat-19221505052012.jpg)
+
+***
+
+[The Great Hack Netflix](https://www.youtube.com/watch?v=8YO7dXNhFjc) : Retour sur l'histoire de la boîte à l'origine du Brexit.
+
+***
+
+![image](https://fr.web.img6.acsta.net/pictures/19/07/16/09/30/5358083.jpg)
+
+***
+
+Documentaire exposant des biais complotistes dans son discours
+
+[Hold-Up](https://fr.wikipedia.org/wiki/Hold-up_(film,_2020)) : Documentaire exposant des biais complotistes dans son discours
+
+***
+
+BD uchronique [La Présidente](https://fr.wikipedia.org/wiki/La_Pr%C3%A9sidente_(bande_dessin%C3%A9e)) : Que se passerait-t-il si Marine Le Pen avait été élue en 2017 ?
+
+***
+
+[Révélation - La véritable identité des chats / William Laboury et les élèves de 2GA du Lycée Madeleine Vionnet (Bondy)](https://vimeo.com/166931978)
+
+***
+
+[Clément Viktorovitch décrypte Hold Up le documentaire](https://www.facebook.com/598019356910092/posts/3721338887911441/)
+
+_**Empoisonner le puits**_ : "Procédé qui consiste à jeter par avance le discrédit sur toutes les personnes susceptibles d'apporter une contradiction".
+
+Partir de faits sensés vers des théories complotistes en usant de procédés fallacieux
+
+_**Argument d'autorité et de transfert d'autorité**_ : incorporer à un argument une une valeur de vérité alors que la crédibilité d'un des émetteurs est contestable
+
+_**Yes Set**_ : psychologie de l'engagement où l'on amène à faire accepter des arguments de plus en plus contestable
+
+_**Concaténation**_ (Marabout Bout de ficelle) : organiser le propos par association d'idée sans cohérence d'ensemble
+
+Assouplir l'esprit critique pour produire du consentement en faisant faire accepter des idées contestables sans avoir les moyens de se défendre.
+
+***
+
+[La Fabrique du Mensonge](https://www.lumni.fr/programme/la-fabrique-du-mensonge) : Série de documentaire sur des affaires médiatiques autour des "fake news".
+
+***
+
+[Defakator : La quête du dialogue - LE YOUTUBE GAME](https://www.youtube.com/watch?v=XM1ssJ8yxdg&feature=share&fbclid=IwAR0PD8g5pJfP350V4FiCQnIJXTfTQH-Dg2Msnyz9Pq6ryRHMre6Mh1x2hx0) : Vidéo à choix multiple sur une simulation de débat foireux 
+
+### Puis quand vous avez résolu ces questions, vous pouvez revenir à l'écriture de votre film en vous posant les questions suivante (troisième série)
+
+## Questions 3 : Genre/ style Dans quel « genre » classifieriez vous votre projet (docu, humour, film noir etc...) ? pensez à un autre genre que celui imaginé à l'origine pour votre projet : est ce que cela provoque quelque chose d'intéressant ?
+
+### Angle/Point de vue. Quel est votre point de vue, votre angle d'attaque du sujet ? Etes-vous d'accord ou en contradiction avec ce que vous montrez (par exemple si vous dénoncez quelque chose) ?
+
+### Personnages. Qui est ou qui sont le.s personnage.s qui portent votre sujet, votre parole (ou qui dénoncent) ? Ces personnages peuvent tout autant être des objets ou des paysages mais le sujet se matérialise toujours dans un ou plusieurs personnages. Qui sont ils ? Quel est leur parcours ? Évoluent-ils au cours du film ou non ?
+
+### Temps/linéarité essayez tout d'abord de raconter votre narration de façon linéaire puis essayer le flash back, l'anticipation etc...pour trouver la bonne temporalité pour raconter votre récit.
+
+### Ton/style
 
 J'ai fait le choix que sur une période de  minutes, afin de permettre au spectateur de pouvoir comprendre rapidement le jeux, qu'il ne connaisse pas toutes les règles, il y a des règles implicites comme la combinatoire des expériences audio-visuelles qui se lanceront pendant l'expérience. Le spectateur fait des choix sans savoir comment ces derniers vont se répercuter, le set sera à la fois généré aléatoirement et influencé par certains canaux.
 
@@ -73,65 +153,6 @@ Possibilité de droit de citation
 
 définir une arborescence de causalité
 
-Empoisonner le puits : "Procédé qui consiste à jeter par avance le discrédit sur toutes les personnes susceptibles d'apporter une contradiction".
-
-Partir de faits sensés vers des théories complotistes en usant de procédés fallacieux
-
-Argument d'autorité et de transfert d'autorité : incorporer à un argument une une valeur de vérité alors que la crédibilité d'un des émetteurs est contestable
-
-Yes Set : psychologie de l'engagement où l'on amène à faire accepter des arguments de plus en plus contestable
-
-Concaténation (Marabout Bout de ficelle) : organiser le propos par association d'idée sans cohérence d'ensemble
-
-Assouplir l'esprit critique pour produire du consentement en faisant faire accepter des idées contestables sans avoir les moyens de se défendre.
-
-### Pourquoi ainsi ? Pourquoi le choix (ou non) de l'animation ?
-
-### Quels graphisme et son pour quel sens ?
-
-### Connaissez vous des précurseurs à votre projets ? Des œuvres ou artistes qui sont des sources d'inspiration ? d'autres films qui traitent du même sujet (même s'ils le traitent différemment) ? En quoi votre projet s'inspire ou se détache de ces références ?
-
-Trouver une manière de décoder et explorer les flux d'informations par le biais du corps (référence aux datas-cowboy du [Neuromencer](https://fr.wikipedia.org/wiki/Neuromancien) de William Gibson).
-
-![image](https://images-na.ssl-images-amazon.com/images/I/91yXdjXLTjL.jpg)
-
-cf. [L'exercice de l'Etat](https://fr.wikipedia.org/wiki/L%27Exercice_de_l%27%C3%89tat)
-
-![image](http://www.cinemapassion.com/covers_temp/covers3/L_Exercice_de_l_Etat-19221505052012.jpg)
-
 Pour que la narration puisse tenir, choisir un sujet, trouver des manières d'influencer le débat
 
-[Cambridge Analytica Netflix](https://www.youtube.com/watch?v=8YO7dXNhFjc)
-
-![image](https://fr.web.img6.acsta.net/pictures/19/07/16/09/30/5358083.jpg)
-
-documentaire exposant des biais complotistes dans son discours
-
-[Hold-Up](https://fr.wikipedia.org/wiki/Hold-up_(film,_2020))
-
-![image](https://fr.web.img3.acsta.net/pictures/20/11/11/15/20/1134903.jpg)
-
-Bd uchronique [La Présidente](https://fr.wikipedia.org/wiki/La_Pr%C3%A9sidente_(bande_dessin%C3%A9e))
-
-![image](https://images-na.ssl-images-amazon.com/images/I/81tOphIBwRL.jpg)
-
-[Révélation - La véritable identité des chats / William Laboury et les élèves de 2GA du Lycée Madeleine Vionnet (Bondy)](https://vimeo.com/166931978)
-
-[Clément Viktorovitch décrypte Hold Up le documentaire](https://www.facebook.com/598019356910092/posts/3721338887911441/)
-
-[La fabrique du mensonge](https://www.lumni.fr/programme/la-fabrique-du-mensonge)
-
-[Defakator : La quête du dialogue - LE YOUTUBE GAME](https://www.youtube.com/watch?v=XM1ssJ8yxdg&feature=share&fbclid=IwAR0PD8g5pJfP350V4FiCQnIJXTfTQH-Dg2Msnyz9Pq6ryRHMre6Mh1x2hx0)
-
-### Puis quand vous avez résolu ces questions, vous pouvez revenir à l'écriture de votre film en vous posant les questions suivante (troisième série)
-
-## Questions 3 : Genre/ style Dans quel « genre » classifieriez vous votre projet (docu, humour, film noir etc...) ? pensez à un autre genre que celui imaginé à l'origine pour votre projet : est ce que cela provoque quelque chose d'intéressant ?
-
-### Angle/Point de vue. Quel est votre point de vue, votre angle d'attaque du sujet ? Etes-vous d'accord ou en contradiction avec ce que vous montrez (par exemple si vous dénoncez quelque chose) ?
-
-### Personnages. Qui est ou qui sont le.s personnage.s qui portent votre sujet, votre parole (ou qui dénoncent) ? Ces personnages peuvent tout autant être des objets ou des paysages mais le sujet se matérialise toujours dans un ou plusieurs personnages. Qui sont ils ? Quel est leur parcours ? Évoluent-ils au cours du film ou non ?
-
-### Temps/linéarité essayez tout d'abord de raconter votre narration de façon linéaire puis essayer le flash back, l'anticipation etc...pour trouver la bonne temporalité pour raconter votre récit.
-
-### Ton/style
 
