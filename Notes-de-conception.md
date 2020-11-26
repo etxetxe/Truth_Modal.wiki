@@ -42,15 +42,19 @@ L'autre enjeu consiste à faire à la fois une introduction aux enjeux narratifs
 
 Ce qui m'amène à définir à la fois les règles et mécaniques de mon jeu mais également l'interface et l'expérience utilisateur de ce dernier.
 
-Enfin, il me paraît également important de pouvoir établir un flux de travail efficace qui puisse me permettre d'établir par itération les blocs que je vais apporter au fur et à mesure au jeu.
+Enfin, il me paraît également important de pouvoir établir un flux de travail efficace qui puisse me permettre d'amener par itération les briques successives qui formeront mon jeu.
 
-### Une fois les réponses à la première série de questions satisfaisante vous pouvez envisager de vous poser la deuxième série de question pour préciser vos choix et définir vos choix de médium, vos choix graphiques;
+### Une fois les réponses à la première série de questions satisfaisante vous pouvez envisager de vous poser la deuxième série de question pour préciser vos choix et définir vos choix de médium, vos choix graphiques.
 
 ## Questions 2 : Moyens
 
 ### Que souhaitez-vous faire passer à travers votre projet ?
 
-Expérience VR de 10 minutes racontant l'histoire d'un agent, incarné par le spectateur, dont l'objectif est d'influencer un débat en cours afin de faire voter une loi, un expert pour parlementaire pitch de départ
+Le spectateur incarne un agent, un expert pour parlementaire, dont la mission est d'arbitrer le flux médiatique en continu qui influence un débat en cours sur le vote d'une loi.
+
+Pour ce faire, celui-ci évolue dans un bureau où sont disposés sur les murs des écrans qui constitue autant de canaux médiatiques qui s'offre à lui : on y retrouve pêle-mêle des retransmissions de JT, des fils de réseaux sociaux, des graphiques, des articles de presse, des extraits radiophonique.
+
+Afin de pouvoir démêler le vrai du faux, le spectateur doit disposer ces écrans au sein de son environnement et croiser ainsi les différentes informations qui peuvent apparaître successivement ou simultanément et persister plus ou moins longtemps. On ne peut afficher qu'un nombre limité d'écran à la fois qu'il est possible d'agrandir ou de réduire, influant de ce fait sur le nombre de canaux affichable, afin d'isoler un canal sur lequel on voudrait se concentrer en particulier.
 
 Réutiliser des codes médiatiques actuellement existant.
 La possibilité de pouvoir disposer ces écrans au sein d'un environnement, on ne peut pas avoir tout les canaux en même temps, pour écouter confortablement un canal il est possible de l'agrandir, mais ce au détriment du nombre de canaux affichable. 
@@ -83,7 +87,7 @@ Assouplir l'esprit critique pour produire du consentement en faisant faire accep
 
 ### Pourquoi ainsi ? Pourquoi le choix (ou non) de l'animation ?
 
-### Quel graphisme pour quel sens ?
+### Quels graphisme et son pour quel sens ?
 
 ### Connaissez vous des précurseurs à votre projets ? Des œuvres ou artistes qui sont des sources d'inspiration ? d'autres films qui traitent du même sujet (même s'ils le traitent différemment) ? En quoi votre projet s'inspire ou se détache de ces références ?
 
