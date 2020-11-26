@@ -34,7 +34,19 @@ Une expérience VR qui nous fait prendre conscience de nos propre biais cognitif
 Parler de comment ça marche et comment ne pas se faire avoir.
 
 Exercice de l'uchronie, casse-gueule mais une manière de mettre en garde et penser des alternatives.
-Simuler des situations de crise afin de trouver des paliatifs.
+Simuler des situations de crise afin de trouver des palliatifs.
+
+Aspect cynique, ces nouveaux experts peuvent gagner de l'argent sur la crédulité des gens
+
+Pendant longtemps, les réseaux sociaux ne se sont pas intéressé à ce que partageaient les gens, ils s'occupaient avent tout des outils mais pas du contenu, l'intérêt est de générer du revenu sur les échanges et les trafics.
+
+Comment inventer une modération en fonction des modalités d'utilisation de réseaux sociaux et des communautés.
+
+Prochaine étape : Définir nos biais cognitif, pouquoi est-ce que l'on ne retombe pas sur nos pieds, comment on tire les ficelles.
+
+Comment fonctionne ces biais cognitifs, comment les utiliser dans une expérience VR, comment faire prendre conscience au spectateur qu'il s'est fait avoir ?
+
+Esthétique ?
 
 ### Quel est le plus grand défi à surmonter dans votre projet ?
 
@@ -69,6 +81,8 @@ Bd uchronique [La Présidente](https://fr.wikipedia.org/wiki/La_Pr%C3%A9sidente_
 [Clément Viktorovitch décrypte Hold Up le documentaire](https://www.facebook.com/598019356910092/posts/3721338887911441/)
 
 [La fabrique du mensonge](https://www.lumni.fr/programme/la-fabrique-du-mensonge)
+
+[Defakator : La quête du dialogue - LE YOUTUBE GAME](https://www.youtube.com/watch?v=XM1ssJ8yxdg&feature=share&fbclid=IwAR0PD8g5pJfP350V4FiCQnIJXTfTQH-Dg2Msnyz9Pq6ryRHMre6Mh1x2hx0)
 
 Faire un animatique départ résumant le contexte de départ
 
