@@ -30,16 +30,34 @@ Ce projet est pensé comme un [_**serious game**_](https://fr.wikipedia.org/wiki
 
 Il s'agit de s'adresser dans ce cas là à des spectateurs "conscients" et "sensibles" de ces sujets mais qui n'auraient pas les outils intellectuels et pratique nécessaire pour savoir comment marche les procédés de manipulation et comment ne pas se faire avoir.
 
-Exercice de l'uchronie, casse-gueule mais une manière de mettre en garde et penser des alternatives.
-Simuler des situations de crise au travers d'un situation fictive uchronique semble être une bonne manière de mettre en garde et trouver des palliatifs.
+Simuler des situations de crise au travers d'un situation fictive uchronique semble être une bonne manière de mettre en garde afin de pouvoir ensuite trouver des palliatifs.
 
 ### Quel est le plus grand défi à surmonter dans votre projet ?
 
-Prochaine étape : Définir nos biais cognitif, pouquoi est-ce que l'on ne retombe pas sur nos pieds, comment on tire les ficelles.
+La plus grande difficulté de mon projet vient de sa nature intrinsèque : faire un [_**serious game**_](https://fr.wikipedia.org/wiki/Jeu_s%C3%A9rieux) implique à la fois de connaître finement son sujet et surtout de le vulgariser à travers des mécaniques signifiantes et adaptées à la situation auquel le joueur serait confronté dans la vrai vie.
 
-Comment fonctionne ces biais cognitifs, comment les utiliser dans une expérience VR, comment faire prendre conscience au spectateur qu'il s'est fait avoir ?
+Il s'agit ensuite de définir les biais cognitifs les plus significatifs dans les entreprises de manipulation : pourquoi est-ce que l'on ne retombe pas sur nos pieds, comment on tire les ficelles ? Et comment les utiliser au sein d'une expérience VR afin de faire prendre conscience au spectateur qu'il s'est fait avoir ?
 
-Faire un animatique départ résumant le contexte de départ
+L'autre enjeu consiste à faire à la fois une introduction aux enjeux narratifs de mon histoire mais également un didacticiel expliquant les mécaniques afin de fixer un objectif que le spectateur doit atteindre à la fin de l'expérience.
+
+Ce qui m'amène à définir à la fois les règles et mécaniques de mon jeu mais également l'interface et l'expérience utilisateur de ce dernier.
+
+Enfin, il me paraît également important de pouvoir établir un flux de travail efficace qui puisse me permettre d'établir par itération les blocs que je vais apporter au fur et à mesure au jeu.
+
+### Une fois les réponses à la première série de questions satisfaisante vous pouvez envisager de vous poser la deuxième série de question pour préciser vos choix et définir vos choix de médium, vos choix graphiques;
+
+## Questions 2 : Moyens
+
+### Que souhaitez-vous faire passer à travers votre projet ?
+
+Expérience VR de 10 minutes racontant l'histoire d'un agent, incarné par le spectateur, dont l'objectif est d'influencer un débat en cours afin de faire voter une loi, un expert pour parlementaire pitch de départ
+
+Réutiliser des codes médiatiques actuellement existant.
+La possibilité de pouvoir disposer ces écrans au sein d'un environnement, on ne peut pas avoir tout les canaux en même temps, pour écouter confortablement un canal il est possible de l'agrandir, mais ce au détriment du nombre de canaux affichable. 
+
+L'information est en continue et le spectateur doit piloter les différents canaux (écrans type JT, graphiques, enregistrements audio,... reprenant des codes médiatiques usuels) qui s'offrent à lui.
+
+J'ai fait le choix que sur une période de  minutes, afin de permettre au spectateur de pouvoir comprendre rapidement le jeux, qu'il ne connaisse pas toutes les règles, il y a des règles implicites comme la combinatoire des expériences audio-visuelles qui se lanceront pendant l'expérience. Le spectateur fait des choix sans savoir comment ces derniers vont se répercuter, le set sera à la fois généré aléatoirement et influencé par certains canaux.
 
 "Vous êtes pour cette loi, vous êtes contre cette loi ?"
 
@@ -62,21 +80,6 @@ Yes Set : psychologie de l'engagement où l'on amène à faire accepter des argu
 Concaténation (Marabout Bout de ficelle) : organiser le propos par association d'idée sans cohérence d'ensemble
 
 Assouplir l'esprit critique pour produire du consentement en faisant faire accepter des idées contestables sans avoir les moyens de se défendre.
-
-### Une fois les réponses à la première série de questions satisfaisante vous pouvez envisager de vous poser la deuxième série de question pour préciser vos choix et définir vos choix de médium, vos choix graphiques;
-
-## Questions 2 : Moyens
-
-### Que souhaitez-vous faire passer à travers votre projet ?
-
-Expérience VR de 10 minutes racontant l'histoire d'un agent, incarné par le spectateur, dont l'objectif est d'influencer un débat en cours afin de faire voter une loi, un expert pour parlementaire pitch de départ
-
-Réutiliser des codes médiatiques actuellement existant.
-La possibilité de pouvoir disposer ces écrans au sein d'un environnement, on ne peut pas avoir tout les canaux en même temps, pour écouter confortablement un canal il est possible de l'agrandir, mais ce au détriment du nombre de canaux affichable. 
-
-L'information est en continue et le spectateur doit piloter les différents canaux (écrans type JT, graphiques, enregistrements audio,... reprenant des codes médiatiques usuels) qui s'offrent à lui.
-
-J'ai fait le choix que sur une période de  minutes, afin de permettre au spectateur de pouvoir comprendre rapidement le jeux, qu'il ne connaisse pas toutes les règles, il y a des règles implicites comme la combinatoire des expériences audio-visuelles qui se lanceront pendant l'expérience. Le spectateur fait des choix sans savoir comment ces derniers vont se répercuter, le set sera à la fois généré aléatoirement et influencé par certains canaux.
 
 ### Pourquoi ainsi ? Pourquoi le choix (ou non) de l'animation ?
 
