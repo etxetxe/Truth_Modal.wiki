@@ -31,7 +31,10 @@ Une expérience VR qui nous fait prendre conscience de nos propre biais cognitif
 
 Élections américaines avec la contestation des résultats par Donald Trump, complots surfant sur la tendance des errements de la gestion du Covid19.
 
-Parler de comment ça marche et comment ne pas se faire avoir
+Parler de comment ça marche et comment ne pas se faire avoir.
+
+Exercice de l'uchronie, casse-gueule mais une manière de mettre en garde et penser des alternatives.
+Simuler des situations de crise afin de trouver des paliatifs.
 
 ### Quel est le plus grand défi à surmonter dans votre projet ?
 
@@ -60,6 +63,12 @@ documentaire exposant des biais complotistes dans son discours
 Bd uchronique [La Présidente](https://fr.wikipedia.org/wiki/La_Pr%C3%A9sidente_(bande_dessin%C3%A9e))
 
 ![image](https://images-na.ssl-images-amazon.com/images/I/81tOphIBwRL.jpg)
+
+[Révélation - La véritable identité des chats / William Laboury et les élèves de 2GA du Lycée Madeleine Vionnet (Bondy)](https://vimeo.com/166931978)
+
+[Clément Viktorovitch décrypte Hold Up le documentaire](https://www.facebook.com/598019356910092/posts/3721338887911441/)
+
+[La fabrique du mensonge](https://www.lumni.fr/programme/la-fabrique-du-mensonge)
 
 Faire un animatique départ résumant le contexte de départ
 
