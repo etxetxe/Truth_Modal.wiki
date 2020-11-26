@@ -4,11 +4,11 @@
 
 ### Pourquoi ce sujet ? Quelles sont les intentions de l'histoire que vous racontez ?
 
-Expérience VR de 10 minutes racontant l'histoire d'un agent, incarné par le spectateur, dont l'objectif est d'influencer un débat en cours afin de faire voter une loi, un expert pour parlementaire
+Expérience VR de 10 minutes racontant l'histoire d'un agent, incarné par le spectateur, dont l'objectif est d'influencer un débat en cours afin de faire voter une loi, un expert pour parlementaire pitch de départ
 
 ### Pourquoi vous ? Pourquoi cela vous intéresse t-il ? En quoi cela est-il important pour vous ? Pourquoi ce sujet doit-il être traité par vous ?
 
-L'information est en continue et le spectateur doit piloter les différents canaux (écrans type jt, graphique, enregistrements audio,... reprenant des codes médiatiques usuels) qui s'offrent à lui.
+L'information est en continue et le spectateur doit piloter les différents canaux (écrans type JT, graphiques, enregistrements audio,... reprenant des codes médiatiques usuels) qui s'offrent à lui.
 
 ### Pourquoi maintenant (rapport à la société contemporain, à l'actualité...) ?
 
@@ -18,6 +18,15 @@ La possibilité de pouvoir disposer ces écrans au sein d'un environnement, on n
 ### Pour qui ? A qui le projet s'adresse t-il ?
 
 Alors que l'information est à porté de tout.e.s, pourquoi continue-t-on de croire en des théories du complot ?
+Parler du débunkage, du fact-checking.
+Pourquoi malgré la profusion d'information, la post-vérité reste présente ?
+Évolution inquiétante de nos sociétés
+Trouver une manière de décoder et explorer les flux d'informations par le biais du corps (référence aux datas-cowboy du [Neuromencer](https://fr.wikipedia.org/wiki/Neuromancien) de William Gibson).
+
+![image](https://images-na.ssl-images-amazon.com/images/I/91yXdjXLTjL.jpg)
+
+Constat inquiétant que l'information en flux continu influence les politiques, même lorsqu'elle est fausse.
+Je souhaite mettre le spectateur dans la constatation de ses propres biais d'interprétation de l'information
 
 ### Quel est le plus grand défi à surmonter dans votre projet ?
 
@@ -27,11 +36,15 @@ J'ai fait le choix que sur une période de  minutes, afin de permettre au specta
 
 ## Questions 2 :
 
-cf. [L'exercice du Pouvoir](https://fr.wikipedia.org/wiki/L%27Exercice_de_l%27%C3%89tat)
+cf. [L'exercice de l'Etat](https://fr.wikipedia.org/wiki/L%27Exercice_de_l%27%C3%89tat)
+
+![image](http://www.cinemapassion.com/covers_temp/covers3/L_Exercice_de_l_Etat-19221505052012.jpg)
 
 Pour que la narration puisse tenir, choisir un sujet, trouver des manières d'influencer le débat
 
 [Cambridge Analytica Netflix](https://www.youtube.com/watch?v=8YO7dXNhFjc)
+
+![image](https://fr.web.img6.acsta.net/pictures/19/07/16/09/30/5358083.jpg)
 
 Faire un animatique départ résumant le contexte de départ
 
