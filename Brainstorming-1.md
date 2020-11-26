@@ -26,7 +26,12 @@ Trouver une manière de décoder et explorer les flux d'informations par le biai
 ![image](https://images-na.ssl-images-amazon.com/images/I/91yXdjXLTjL.jpg)
 
 Constat inquiétant que l'information en flux continu influence les politiques, même lorsqu'elle est fausse.
-Je souhaite mettre le spectateur dans la constatation de ses propres biais d'interprétation de l'information
+Je souhaite mettre le spectateur dans la constatation de ses propres biais d'interprétation de l'information.
+Une expérience VR qui nous fait prendre conscience de nos propre biais cognitifs et qui pose le constat inquiétant que l'information en flux continue influence les politiques, même lorsqu'elle est fausse.
+
+Élections américaines avec la contestation des résultats par Donald Trump, complots surfant sur la tendance des errements de la gestion du Covid19.
+
+Parler de comment ça marche et comment ne pas se faire avoir
 
 ### Quel est le plus grand défi à surmonter dans votre projet ?
 
@@ -45,6 +50,16 @@ Pour que la narration puisse tenir, choisir un sujet, trouver des manières d'in
 [Cambridge Analytica Netflix](https://www.youtube.com/watch?v=8YO7dXNhFjc)
 
 ![image](https://fr.web.img6.acsta.net/pictures/19/07/16/09/30/5358083.jpg)
+
+documentaire exposant des biais complotistes dans son discours
+
+[Hold-Up](https://fr.wikipedia.org/wiki/Hold-up_(film,_2020))
+
+![image](https://fr.web.img3.acsta.net/pictures/20/11/11/15/20/1134903.jpg)
+
+Bd uchronique [La Présidente](https://fr.wikipedia.org/wiki/La_Pr%C3%A9sidente_(bande_dessin%C3%A9e))
+
+![image](https://images-na.ssl-images-amazon.com/images/I/81tOphIBwRL.jpg)
 
 Faire un animatique départ résumant le contexte de départ
 
@@ -70,7 +85,7 @@ définir une arborescence de causalité
 
 ## Questions 3 : Genre/ style Dans quel « genre » classifieriez vous votre projet (docu, humour, film noir etc...) ? pensez à un autre genre que celui imaginé à l'origine pour votre projet : est ce que celà provoque quelque chose d'intéressant ?
 
-### Angle/Point de vue. Quel est votre point de vue, votre angle d'attaquedu sujet ? Etes-vous d'accord ou en contradiction avec ce que vous montrez (par exemple si vous dénoncez quelque chose) ?
+### Angle/Point de vue. Quel est votre point de vue, votre angle d'attaque du sujet ? Etes-vous d'accord ou en contradiction avec ce que vous montrez (par exemple si vous dénoncez quelque chose) ?
 
 ### Personnages. Qui est ou qui sont le.s personnage.s qui portent votre sujet, votre parole (ou qui dénoncent) ? Ces personnages peuvent tout autant être des objets ou des paysages mais le sujet se matérialise toujours dans un ou plusieurs personnages. Qui sont ils ? Quel est leur parcours ? Évoluent-ils au cours du film ou non ?
 
