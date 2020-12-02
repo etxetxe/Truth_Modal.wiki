@@ -128,8 +128,6 @@ Ce sont des personnage vivant en marge des institutions qui prêtent leur expert
 
 ***
 
-Documentaire exposant des biais complotistes dans son discours
-
 [Hold-Up](https://fr.wikipedia.org/wiki/Hold-up_(film,_2020)) : Documentaire exposant des biais complotistes dans son discours
 
 ***
@@ -183,6 +181,10 @@ Assouplir l'esprit critique pour produire du consentement en faisant faire accep
 ***
 
 [Conférence publique sur le documentaire "Opération Lune" (2002) avec le réalisateur William Karrel, 2004](https://www.youtube.com/watch?v=0SrPojShjVQ)
+
+***
+
+[Les relais du conspirationnisme: «Hold-up» sur une contre-culture](https://www.mediapart.fr/journal/france/021220/les-relais-du-conspirationnisme-hold-sur-une-contre-culture?page_article=1?page_article=1&userid=18165369-a952-41b9-bc7f-eb415bb54ce5)
 
 ***
 
