@@ -166,6 +166,26 @@ Assouplir l'esprit critique pour produire du consentement en faisant faire accep
 
 ***
 
+[Channel 4 : How QAnon nearly ruined my life](https://www.facebook.com/Channel4News/videos/710539739876634)
+
+***
+
+[If Someone Shares the ‘Plandemic’ Video, How Should You Respond?](https://www.theatlantic.com/family/archive/2020/05/plandemic-video-what-to-say-conspiracy/611464/)
+
+***
+
+[How to talk to a QAnon follower this Christmas](https://www.reddit.com/r/ReQovery/comments/jzr8aq/how_to_talk_to_a_qanon_follower_this_christmas/)
+
+***
+
+[Conspirationnisme: familles et amis tirent la sonnette d’alarme](https://www.mediapart.fr/journal/france/021220/conspirationnisme-familles-et-amis-tirent-la-sonnette-d-alarme?userid=e0b9533d-e7e9-4aae-9b66-5f68734252ad)
+
+***
+
+[Conférence publique sur le documentaire "Opération Lune" (2002) avec le réalisateur William Karrel, 2004](https://www.youtube.com/watch?v=0SrPojShjVQ)
+
+***
+
 ### Puis quand vous avez résolu ces questions, vous pouvez revenir à l'écriture de votre film en vous posant les questions suivante (troisième série)
 
 ***
