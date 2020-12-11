@@ -228,5 +228,7 @@ Pour que la narration puisse tenir, choisir un sujet, trouver des manières d'in
 
 Éviter d'ouvrir trop de portes
 
+Dialectique expérience/croyance
+
 
 
