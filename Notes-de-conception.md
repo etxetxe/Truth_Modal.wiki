@@ -192,6 +192,12 @@ Assouplir l'esprit critique pour produire du consentement en faisant faire accep
 
 ***
 
+[AN DOMHAN I Gaëtan Le Coarer Présentation Courant3D I Cnam-Enjmin Angoulême 2020](https://www.youtube.com/watch?v=P8lpFxmRKk4&feature=youtu.be&fbclid=IwAR3pbdp5VwY2tgTYB_ZWYU82RsuCl--kQQXJoZISXvL-MDLjcIGCAWZ4dxk) 
+
+“Sur invitation de François Serre, directeur du festival Courant 3D, communication autour de mon sujet de thèse “Bande Dessinée et Réalité Mixte, vers de nouveaux espaces de narration“, et rencontre avec les acteurs du monde de la réalité virtuelle, augmentée et mixte. Cette vidéo reprend la présentation visuelle préparé pour l’intervention faite le Vendredi 2 Octobre. J’aborde mon parcours, mon sujet, la méthodologie de recherche-création et le projet AN DOMHAN.“ 
+
+***
+
 ### Puis quand vous avez résolu ces questions, vous pouvez revenir à l'écriture de votre film en vous posant les questions suivante (troisième série)
 
 ***
