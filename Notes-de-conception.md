@@ -188,6 +188,10 @@ Assouplir l'esprit critique pour produire du consentement en faisant faire accep
 
 ***
 
+[Unicorn Riot: Discord Leaks](https://discordleaks.unicornriot.ninja/discord/) Unicorn Riot a obtenu des centaines de milliers de messages de serveurs de discussion Discord suprémacistes blancs et néo-nazis après Charlottesville. Unicorn Riot Discord Leaks ouvre les centres d'activités d'extrême droite à l'examen du public par le biais du journalisme de données
+
+***
+
 ### Puis quand vous avez résolu ces questions, vous pouvez revenir à l'écriture de votre film en vous posant les questions suivante (troisième série)
 
 ***
