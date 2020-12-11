@@ -226,5 +226,7 @@ définir une arborescence de causalité
 
 Pour que la narration puisse tenir, choisir un sujet, trouver des manières d'influencer le débat
 
+Éviter d'ouvrir trop de portes
+
 
 
