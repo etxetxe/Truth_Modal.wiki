@@ -112,6 +112,14 @@ Ce sont des personnage vivant en marge des institutions qui prêtent leur expert
 
 ***
 
+![image](https://github.com/etxetxe/VR_Bifurcation/blob/main/VRDraw2.png)
+
+***
+
+![image](https://github.com/etxetxe/VR_Bifurcation/blob/main/VRDraw3.png)
+
+***
+
 ### Connaissez vous des précurseurs à votre projets ? Des œuvres ou artistes qui sont des sources d'inspiration ? d'autres films qui traitent du même sujet (même s'ils le traitent différemment) ? En quoi votre projet s'inspire ou se détache de ces références ?
 
 ***
