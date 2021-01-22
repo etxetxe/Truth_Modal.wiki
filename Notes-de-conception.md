@@ -210,6 +210,24 @@ Assouplir l'esprit critique pour produire du consentement en faisant faire accep
 
 ***
 
+#### Projet de loi sur la certification numérique :
+
+Présenté à l'Assemblée Nationale le 6 février 2022 en pleine tension politique liée aux échéances des élections présidentielles, la certification numérique doit englober un grand nombre de questions à débattre concernant le faux, la falsification et la fraude.
+
+Exemple : Tout document numérisé au sein de l'Administration et de la Justice devra faire mention d'un sceau de certification officiel de l'état, dans la suite de ce qui existe déjà actuellement, afin d'être valide et utilisable. Le régime de transition pour mettre à jour les archives actuelles en conformité avec les nouvelles directives devrait durer jusqu'en 2028 et inclue l'ensemble des corps professionnels, la Sécurité Sociale, ...
+
+Les partis politique devront fournir un document ou un organe de contrôle attestant de la stricte gestion de leur trésorerie : tout manquement aux règles fera l'objet d'une sanction définie par la loi.
+
+Encadrement d'un système de régulation et de modération de l'actualité par les réseaux sociaux et les grands groupes de presse.
+
+est-il possible de soutenir la vérité en tant que principe universel au sein d'un débat dont l'enjeu doit déboucher sur une prise de position, donc d'une logique partisane ?
+
+Tout les partis politiques ont intérêt à retourner le débat à leur avantage et à renvoyer à leurs adversaires leurs propres contradictions.
+
+Par le biais de la fiction politique, montrer comment le débat public peut-être parasité par les "fake news" et rendre compte de l'aspect politique et philosophique de la vérité inhérente à cette ère de la "post-vérité". Noyer le spectateur dans un flux d'information à gérer et à canaliser.
+
+***
+
 ### Personnages. Qui est ou qui sont le.s personnage.s qui portent votre sujet, votre parole (ou qui dénoncent) ? Ces personnages peuvent tout autant être des objets ou des paysages mais le sujet se matérialise toujours dans un ou plusieurs personnages. Qui sont ils ? Quel est leur parcours ? Évoluent-ils au cours du film ou non ?
 
 ***
