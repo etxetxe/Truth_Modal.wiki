@@ -210,6 +210,10 @@ Assouplir l'esprit critique pour produire du consentement en faisant faire accep
 
 ***
 
+[Analyse de QAnon par un concepteur de jeux](https://medium.com/curiouserinstitute/a-game-designers-analysis-of-qanon-580972548be5)
+
+***
+
 ### Puis quand vous avez résolu ces questions, vous pouvez revenir à l'écriture de votre film en vous posant les questions suivante (troisième série)
 
 ***
