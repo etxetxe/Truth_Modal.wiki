@@ -214,6 +214,14 @@ Assouplir l'esprit critique pour produire du consentement en faisant faire accep
 
 ***
 
+[qaul.net](https://qaul.net/)
+
+***
+
+[Political Campaigns – Battle of Opinion on Social Media - Marc Lee - depuis 2016](https://marclee.io/en/political-campaigns-battle-of-opinion-on-social-media/)
+
+***
+
 ### Puis quand vous avez résolu ces questions, vous pouvez revenir à l'écriture de votre film en vous posant les questions suivante (troisième série)
 
 ***
