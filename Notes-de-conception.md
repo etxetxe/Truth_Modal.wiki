@@ -282,5 +282,8 @@ Pour que la narration puisse tenir, choisir un sujet, trouver des manières d'in
 
 Dialectique expérience/croyance
 
+***
 
+![image](https://github.com/etxetxe/VR_Bifurcation/blob/site/20210319_151610.jpg)
 
+***
