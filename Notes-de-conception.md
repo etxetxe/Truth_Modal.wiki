@@ -287,3 +287,7 @@ Dialectique expérience/croyance
 ![image](https://github.com/etxetxe/VR_Bifurcation/blob/site/20210319_151610.jpg)
 
 ***
+
+![Alt Text](https://github.com/etxetxe/VR_Bifurcation/blob/site/VR_test.gif)
+
+***
